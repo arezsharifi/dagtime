@@ -1,0 +1,12 @@
+{
+  "managed_by": "python-project-developer-bot",
+  "proposal_id": "20261206-165739491047-dagtime",
+  "files": {
+    "LICENSE": "d3b79c2ab87c87a84cec0133a9aef27cd1efb30619773f4a11441dfa430b8ab7",
+    "README.md": "e84ca073c879e1695fd267d61a63fe9c76d533f63982f8cc31f9d3b6d9ddbb46",
+    "pyproject.toml": "657e3bf6376cffabcee63ea287cb55e9ad9a0ddd8dba4bddbd1a3180e1d40682",
+    "src/dagtime/__init__.py": "4a08acdc2c4f7226cb937a6266fa2e6fa040440a29882e7989060ceac6cf0647",
+    "src/dagtime/planner.py": "edb6d54521cdf66b9ae94d30fbc2929bae5cc435e50d800aee54005e2fec09e0",
+    "tests/test_planner.py": "d41ba8b1be8b691bb87a91ae650473c37cdd6a0b398cceba467f25575823b679"
+  }
+}
